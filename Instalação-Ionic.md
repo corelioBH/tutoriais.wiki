@@ -29,10 +29,11 @@ O Ionic requer que o Cordova crie os aplicativos para Android e iOS. Portanto in
 npm install -g cordova
 ```
 
-O teste básico de instalação é rodar o comando
+O teste básico de instalação é rodar o comando e verificar a mensagem conforme tela abaixo.
 
 ```console
 ionic -v
 ```
+
 
 
