@@ -3,9 +3,6 @@
 
 A documentação base desse framework pode ser acessada aqui: https://ionicframework.com.
 
-Para instalá-lo, você pode usar o Node Package Manager (npm), que deve ser primeiramente instalado em seu sistema operacional.
-
-
 Antes de começar a desenvolver com o Ionic, você precisará das seguintes ferramentas. Eles são um requisito para desenvolver praticamente qualquer aplicativo JavaScript moderno nos dias de hoje Mas mesmo se você já os tiver, verifique se está usando versões recentes.
 
 * Um computador com Windows, macOS ou Linux.
