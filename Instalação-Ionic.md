@@ -1,7 +1,8 @@
 
  Ionic é um framework open-source usado para o desenvolvimento de aplicações móveis nativas para iOS e Android, bem como aplicações Web progressivas. (PWA).
 
-A documentação base desse framework pode ser acessada aqui: https://ionicframework.com
+A documentação base desse framework pode ser acessada aqui: https://ionicframework.com.
+
 Para instalá-lo, você pode usar o Node Package Manager (npm), que deve ser primeiramente instalado em seu sistema operacional.
 
 
