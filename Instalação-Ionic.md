@@ -34,6 +34,6 @@ O teste básico de instalação é rodar o comando e verificar a mensagem confor
 ```console
 ionic -v
 ```
-![](https://github.com/corelioBH/tutoriais/wiki/imagens/ionic-instalacao)
+![](https://github.com/corelioBH/tutoriais/wiki/imagens/ionic-instalacao.png)
 
 
