@@ -11,7 +11,7 @@ Antes de começar a desenvolver com o Ionic, você precisará das seguintes ferr
 
 * Um editor de texto ou IDE, de preferência com suporte a TypeScript. Bons exemplos incluem o Visual Studio Code e o editor online StackBlitz (https://stackblitz.com). Ambos são gratuitos. Outras opções populares incluem Atom, WebStorm, Sublime Text, Visual Studio IDE.
 
-* O Node.js, porque inclui o npm, uma ferramenta usada para instalar pacotes JavaScript. Eu recomendo usar a versão mais recente do Node.js LTS (Long Term Support). Em Novembro de 2018, a versão era a 10.13. O endereço para baixar e instalar o Node https://nodejs.org/en/download/
+* O Node.js, porque inclui o npm, uma ferramenta usada para instalar pacotes JavaScript. Eu recomendo usar a versão mais recente do Node.js LTS (Long Term Support). Em Novembro de 2018, a versão era a 10.13. O endereço para baixar e instalar o Node é: (https://nodejs.org/en/download/)
 
 No macOS e no Linux, eu recomendo usar o nvm para instalar o Node.js. Ele permite manter várias versões do Node.js ao mesmo tempo, e você nunca precisa usar o sudo porque tudo está instalado dentro da sua pasta HOME.
 
@@ -20,7 +20,7 @@ No macOS e no Linux, eu recomendo usar o nvm para instalar o Node.js. Ele permit
 Para criar builds e rodar nossos projetos, podemos usar o Ionic CLI (Command Line Interface). Você pode instalá-lo como um pacote npm globalmente em sua máquina simplesmente executando o seguinte comando:
 
 ```console
-npm install -g ionicO
+npm install -g ionic
 ```
 
 O Ionic requer que o Cordova crie os aplicativos para Android e iOS. Portanto instale o Cordova CLI também com o comando:
@@ -29,4 +29,10 @@ O Ionic requer que o Cordova crie os aplicativos para Android e iOS. Portanto in
 npm install -g cordova
 ```
 
-O teste básico de instalação é rodar
+O teste básico de instalação é rodar o comando
+
+```console
+ionic -v
+```
+
+
