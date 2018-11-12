@@ -397,3 +397,6 @@ Agora modifique o formulário details.html com o seguinte código:
 
 Examine na documentação do Ionic as opções dos componentes usados acima (date, number e Select).
 Rode o seu código.
+
+O código fonte da aplicação pode ser encontrado aqui, em caso de dúvida.
+https://github.com/corelioBH/expense-tracker
